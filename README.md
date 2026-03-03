@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/electromist/uploaded-lc-solutions/tree/master/0143-reorder-list) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/electromist/uploaded-lc-solutions/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -50,4 +51,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/electromist/uploaded-lc-solutions/tree/master/0100-same-tree) |
+## String
+|  |
+| ------- |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/electromist/uploaded-lc-solutions/tree/master/1545-find-kth-bit-in-nth-binary-string) |
+## Simulation
+|  |
+| ------- |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/electromist/uploaded-lc-solutions/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 <!---LeetCode Topics End-->
