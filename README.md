@@ -39,10 +39,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/electromist/uploaded-lc-solutions/tree/master/0100-same-tree) |
+| [0572-subtree-of-another-tree](https://github.com/electromist/uploaded-lc-solutions/tree/master/0572-subtree-of-another-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/electromist/uploaded-lc-solutions/tree/master/0100-same-tree) |
+| [0572-subtree-of-another-tree](https://github.com/electromist/uploaded-lc-solutions/tree/master/0572-subtree-of-another-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -51,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/electromist/uploaded-lc-solutions/tree/master/0100-same-tree) |
+| [0572-subtree-of-another-tree](https://github.com/electromist/uploaded-lc-solutions/tree/master/0572-subtree-of-another-tree) |
 ## String
 |  |
 | ------- |
@@ -67,4 +70,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/electromist/uploaded-lc-solutions/tree/master/1582-special-positions-in-a-binary-matrix) |
+## String Matching
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/electromist/uploaded-lc-solutions/tree/master/0572-subtree-of-another-tree) |
+## Hash Function
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/electromist/uploaded-lc-solutions/tree/master/0572-subtree-of-another-tree) |
 <!---LeetCode Topics End-->
