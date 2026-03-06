@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/electromist/uploaded-lc-solutions/tree/master/0023-merge-k-sorted-lists) |
+| [1046-last-stone-weight](https://github.com/electromist/uploaded-lc-solutions/tree/master/1046-last-stone-weight) |
 ## Merge Sort
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1046-last-stone-weight](https://github.com/electromist/uploaded-lc-solutions/tree/master/1046-last-stone-weight) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/electromist/uploaded-lc-solutions/tree/master/1582-special-positions-in-a-binary-matrix) |
 ## Matrix
 |  |
