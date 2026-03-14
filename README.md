@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0338-counting-bits](https://github.com/electromist/uploaded-lc-solutions/tree/master/0338-counting-bits) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/electromist/uploaded-lc-solutions/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 ## Sliding Window
 |  |
@@ -113,4 +114,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/electromist/uploaded-lc-solutions/tree/master/0191-number-of-1-bits) |
+| [0338-counting-bits](https://github.com/electromist/uploaded-lc-solutions/tree/master/0338-counting-bits) |
 <!---LeetCode Topics End-->
