@@ -71,10 +71,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/electromist/uploaded-lc-solutions/tree/master/0054-spiral-matrix) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/electromist/uploaded-lc-solutions/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 ## Array
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/electromist/uploaded-lc-solutions/tree/master/0054-spiral-matrix) |
 | [0268-missing-number](https://github.com/electromist/uploaded-lc-solutions/tree/master/0268-missing-number) |
 | [1046-last-stone-weight](https://github.com/electromist/uploaded-lc-solutions/tree/master/1046-last-stone-weight) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/electromist/uploaded-lc-solutions/tree/master/1582-special-positions-in-a-binary-matrix) |
@@ -82,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/electromist/uploaded-lc-solutions/tree/master/0054-spiral-matrix) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/electromist/uploaded-lc-solutions/tree/master/1582-special-positions-in-a-binary-matrix) |
 ## String Matching
 |  |
