@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/electromist/uploaded-lc-solutions/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/electromist/uploaded-lc-solutions/tree/master/0056-merge-intervals) |
+| [0057-insert-interval](https://github.com/electromist/uploaded-lc-solutions/tree/master/0057-insert-interval) |
 | [0268-missing-number](https://github.com/electromist/uploaded-lc-solutions/tree/master/0268-missing-number) |
 | [1046-last-stone-weight](https://github.com/electromist/uploaded-lc-solutions/tree/master/1046-last-stone-weight) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/electromist/uploaded-lc-solutions/tree/master/1582-special-positions-in-a-binary-matrix) |
