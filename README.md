@@ -51,10 +51,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/electromist/uploaded-lc-solutions/tree/master/0100-same-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/electromist/uploaded-lc-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0572-subtree-of-another-tree](https://github.com/electromist/uploaded-lc-solutions/tree/master/0572-subtree-of-another-tree) |
+| [0785-is-graph-bipartite](https://github.com/electromist/uploaded-lc-solutions/tree/master/0785-is-graph-bipartite) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/electromist/uploaded-lc-solutions/tree/master/0100-same-tree) |
+| [0785-is-graph-bipartite](https://github.com/electromist/uploaded-lc-solutions/tree/master/0785-is-graph-bipartite) |
 ## Binary Tree
 |  |
 | ------- |
@@ -139,4 +141,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/electromist/uploaded-lc-solutions/tree/master/0056-merge-intervals) |
 | [0268-missing-number](https://github.com/electromist/uploaded-lc-solutions/tree/master/0268-missing-number) |
+## Union-Find
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/electromist/uploaded-lc-solutions/tree/master/0785-is-graph-bipartite) |
+## Graph Theory
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/electromist/uploaded-lc-solutions/tree/master/0785-is-graph-bipartite) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/electromist/uploaded-lc-solutions/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/electromist/uploaded-lc-solutions/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
