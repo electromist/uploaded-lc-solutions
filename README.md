@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/electromist/uploaded-lc-solutions/tree/master/0057-insert-interval) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/electromist/uploaded-lc-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/electromist/uploaded-lc-solutions/tree/master/0268-missing-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/electromist/uploaded-lc-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [1046-last-stone-weight](https://github.com/electromist/uploaded-lc-solutions/tree/master/1046-last-stone-weight) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/electromist/uploaded-lc-solutions/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1980-find-unique-binary-string](https://github.com/electromist/uploaded-lc-solutions/tree/master/1980-find-unique-binary-string) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/electromist/uploaded-lc-solutions/tree/master/0338-counting-bits) |
+| [0746-min-cost-climbing-stairs](https://github.com/electromist/uploaded-lc-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/electromist/uploaded-lc-solutions/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 ## Sliding Window
 |  |
